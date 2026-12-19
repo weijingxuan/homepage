@@ -447,12 +447,6 @@ Feel free to contact me via email for academic discussions or potential collabor
   </div>
 </div>
 
-[**Others**](https://scholar.google.com/citations?user=_rbVn8MAAAAJ&hl=zh-CN) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- **arXiv**: MM-Verify: Enhancing Multimodal Reasoning with Chain-of-Thought Verification. Sun, Linzhuang and Liang, Hao and **Wei, Jingxuan** et al.
-- **SMC**: Faster and More Efficient Subject Image Generation for Text-to-Image Diffusion Models. Yu, Bihui and Yao, Zhengbing and **Wei, Jingxuan** et al.
-- **SMC**: SAM-Wav2lip++: Enhancing Behavioral Realism in Synthetic Agents Through Audio-Driven Speech and Action Refinement. Yu, Bihui and Liu, Dawei and **Wei, Jingxuan** et al.
-- **ADMA**: TED-CS: Textual Enhanced Sensitive Video Detection with Common Sense Knowledge. Yu, Bihui and Sun, Linzhuang and **Wei, Jingxuan** et al.
-- **Computers & Electrical Engineering**: Feature-guided Multimodal Sentiment Analysis Towards Industry 4.0. Yu, Bihui and **Wei, Jingxuan** et al.
 
 
 
@@ -479,6 +473,7 @@ Feel free to contact me via email for academic discussions or potential collabor
 - Annual Meeting of the Association for Computational Linguistics (ACL)
 - Empirical Methods in Natural Language Processing (EMNLP)
 - IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 - International Conference on Learning Representations (ICLR)
 - International Conference on Machine Learning (ICML)
 - Conference and Workshop on Neural Information Processing Systems (NeurIPS)
