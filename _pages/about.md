@@ -55,27 +55,32 @@ Feel free to contact me via email for academic discussions or potential collabor
 - *2024.04*: &nbsp;🎉🎉 One paper on <span style="color:#a4dded;">**Knowledge Distillation**</span> is accepted by <span style="color:#a4dded;">**IJCAI 2024**</span>.  
 <!-- - *2025.06*: &nbsp;🎉🎉 I joined the <span style="color:#f4b400;">**Seed Team**</span> in April 2025! Congrats to our <span style="color:#f4b400;">**Deep Thinking LLM**</span> for successfully launching and achieving impressive results in the Gaokao! [PR link](https://mp.weixin.qq.com/s/fI8Xx2FvtnPLpREKjykIJA). -->
 
-# 📝 Publications 
+<span id="-publications"></span>
+
+# Publications
 <style>
-.pub-card { display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); gap: 1.35rem; align-items: start; padding: 1.15rem; margin: 0 0 1rem; border: 1px solid #e1e9f2; border-radius: 16px; background: #fff; box-shadow: 0 6px 22px rgba(25, 53, 86, .06); }
-.pub-visual { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; }
-.pub-venue { display: inline-block; padding: .24rem .65rem; border-radius: 999px; background: #eaf3ff; color: #285b91; border: 1px solid #d6e8fb; font-size: .68rem; font-weight: 700; line-height: 1.3; letter-spacing: .04em; text-transform: uppercase; }
-.pub-image-link { display: block; width: 100%; border: 1px solid #e4ebf3; border-radius: 10px; overflow: hidden; background: #f8fafc; }
-.pub-image-link img { display: block; width: 100%; height: 165px; object-fit: contain; padding: 4px; }
-.pub-image-link::after { content: "View full figure"; display: block; padding: .25rem .5rem; border-top: 1px solid #e4ebf3; color: #37658f; text-align: right; font-size: .68rem; font-weight: 700; }
-.pub-image-link:hover, .pub-image-link:focus-visible { border-color: #82b3df; box-shadow: 0 0 0 3px #dcecff; }
+#publications, #-publications { scroll-margin-top: 5rem; }
+#-publications { display: block; }
+.pub-card { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: 1.6rem; align-items: start; margin: 0; padding: 1.5rem 0 1.65rem; border-top: 1px solid #ddd9d2; }
+.pub-visual { min-width: 0; }
+.pub-venue { margin: 0 0 .65rem; color: #865747; font-size: .78rem; font-weight: 700; letter-spacing: .04em; }
+.pub-image-link { display: block; color: #756b64; text-decoration: none; }
+.pub-image-link img { display: block; width: 100%; height: 145px; object-fit: contain; object-position: left center; }
+.pub-image-link:after { content: "View figure ↗"; display: block; margin-top: .35rem; color: #756b64; font-size: .74rem; text-decoration: underline; text-underline-offset: 2px; }
+.pub-image-link:hover:after, .pub-image-link:focus-visible:after { color: #7d4939; }
+.pub-image-link:focus-visible { outline: 2px solid #865747; outline-offset: 3px; }
 .pub-content { min-width: 0; }
-.pub-content h3 { margin: 0 0 .45rem; font-size: 1.02rem; line-height: 1.35; letter-spacing: -.01em; }
-.pub-content h3 a { color: #17395c; text-decoration: none; }
-.pub-content h3 a:hover { color: #1768aa; text-decoration: underline; }
-.pub-authors { margin: 0 0 .75rem; color: #596b7e; font-size: .82rem; line-height: 1.55; }
-.pub-links { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 .55rem; }
-.pub-links a { display: inline-flex; padding: .3rem .65rem; border: 1px solid #d5e3f1; border-radius: 7px; color: #286398; background: #f6faff; font-size: .73rem; font-weight: 700; line-height: 1.3; text-decoration: none; }
-.pub-links a:hover, .pub-links a:focus-visible { color: #fff; background: #286398; border-color: #286398; }
-.pub-citation { color: #4e6479; font-size: .76rem; }
-.pub-citation summary { cursor: pointer; font-weight: 700; color: #37658f; }
-.pub-citation pre { margin: .55rem 0 0; padding: .8rem; border: 1px solid #e3ebf3; border-radius: 8px; background: #f7f9fc; color: #31475d; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .7rem; line-height: 1.5; }
-@media (max-width: 640px) { .pub-card { grid-template-columns: 1fr; gap: 1rem; padding: 1rem; } .pub-image-link img { height: 200px; } }
+.pub-content h3 { margin: 0 0 .55rem; color: #2e2924; font-family: Georgia, "Times New Roman", serif; font-size: 1.1rem; line-height: 1.35; font-weight: 600; letter-spacing: 0; }
+.pub-content h3 a { color: inherit; text-decoration: none; }
+.pub-content h3 a:hover, .pub-content h3 a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pub-authors { margin: 0 0 .8rem; color: #5a5652; font-size: .83rem; line-height: 1.55; }
+.pub-links { display: flex; flex-wrap: wrap; gap: .9rem; margin: 0 0 .45rem; }
+.pub-links a { color: #805140; font-size: .8rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.pub-links a:hover, .pub-links a:focus-visible { color: #4d2c22; }
+.pub-citation { color: #605b56; font-size: .76rem; }
+.pub-citation summary { cursor: pointer; color: #805140; font-weight: 600; }
+.pub-citation pre { margin: .6rem 0 0; padding: .8rem; border-left: 2px solid #d7cdc2; background: #f8f7f4; color: #393531; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .7rem; line-height: 1.5; }
+@media (max-width: 640px) { .pub-card { grid-template-columns: 1fr; gap: 1rem; padding: 1.25rem 0 1.5rem; } .pub-image-link img { height: auto; max-height: 210px; object-position: left center; } }
 </style>
 
 <!-- PAGER: title and author order verified against arXiv; acceptance follows the existing News announcement. -->
