@@ -25,6 +25,8 @@ Feel free to contact me via email for academic discussions or potential collabor
 
 
 # 🔥 News
+- **2026**: &nbsp;🎉🎉 Our work <span style="color:#a4dded;">**VIGOR: Verifiable Industrial Geometry Optimization and Repair in Scene Programs**</span> has been accepted by <span style="color:#a4dded;">**ICLR 2027**</span>.
+- **2026**: &nbsp;🎉🎉 Our work <span style="color:#a4dded;">**OncoTrace: Structured Cross-Document Knowledge Discovery for Precision Oncology**</span> has been accepted by <span style="color:#a4dded;">**AAAI 2027**</span>.
 - **2026**: &nbsp;🎉🎉 Our work <span style="color:#a4dded;">**PAGER: Bridging the Semantic-Execution Gap in Point-Precise Geometric GUI Control**</span> has been accepted by <span style="color:#a4dded;">**NeurIPS 2026**</span>.
 - **2026**: &nbsp;🎉🎉 Our work <span style="color:#a4dded;">**Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists**</span> has been accepted by <span style="color:#a4dded;">**NeurIPS 2026**</span>.
 - **2026**: &nbsp;🎉🎉 Our work <span style="color:#a4dded;">**TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents**</span> has been accepted by <span style="color:#a4dded;">**NeurIPS 2026**</span>.
