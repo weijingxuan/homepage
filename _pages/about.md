@@ -56,6 +56,134 @@ Feel free to contact me via email for academic discussions or potential collabor
 <!-- - *2025.06*: &nbsp;🎉🎉 I joined the <span style="color:#f4b400;">**Seed Team**</span> in April 2025! Congrats to our <span style="color:#f4b400;">**Deep Thinking LLM**</span> for successfully launching and achieving impressive results in the Gaokao! [PR link](https://mp.weixin.qq.com/s/fI8Xx2FvtnPLpREKjykIJA). -->
 
 # 📝 Publications 
+<!-- PAGER: title and author order verified against arXiv; acceptance follows the existing News announcement. -->
+<div id="publication-pager" style="display: flex; align-items: center; justify-content: flex-start; margin-bottom: 30px; gap: 20px; width: 100%;">
+  <div style="flex: 1; max-width: 40%; text-align: center;">
+    <div style="background-color: #007bff; color: white; padding: 5px 10px; display: inline-block; border-radius: 5px; margin-bottom: 10px;">
+      NeurIPS 2026
+    </div>
+    <!-- No paper thumbnail is available in this repository. -->
+    <div style="background-color: #f4f4f4; color: #007bff; padding: 30px 10px; border-radius: 5px; font-size: 24px; font-weight: bold;">
+      PAGER
+    </div>
+  </div>
+  <div style="flex: 1; padding-left: 20px;">
+    <h3 style="margin: 0;">
+      <a href="https://arxiv.org/abs/2605.15963" style="text-decoration: none; color: #007bff; font-weight: bold;">
+        PAGER: Bridging the Semantic-Execution Gap in Point-Precise Geometric GUI Control
+      </a>
+    </h3>
+    <p style="font-style: italic; margin: 5px 0;">
+      Jingxuan Wei, Xi Bai, Shan Liu, Caijun Jia, Zheng Sun, Xinglong Xu, Siyuan Li, Linzhuang Sun, Bihui Yu, Conghui He, Cheng Tan
+    </p>
+    <p>
+      <a href="https://arxiv.org/pdf/2605.15963" style="text-decoration: none; color: #007bff; font-weight: bold;">[PDF]</a> &nbsp;|&nbsp;
+      <a href="https://github.com/OpenRaiser/Pager" style="text-decoration: none; color: #007bff; font-weight: bold;">[GitHub]</a> &nbsp;|&nbsp;
+      <a href="#bibtex-pager" style="text-decoration: none; color: #007bff; font-weight: bold;">[BibTeX]</a>
+    </p>
+    <pre id="bibtex-pager" style="background-color: #f4f4f4; padding: 6px; border-radius: 3px;
+                overflow-x: auto; font-family: monospace; color: black;
+                white-space: pre-wrap; word-wrap: break-word; word-break: break-word;
+                font-size: 10px; line-height: 1.2; max-width: 100%;">
+@misc{pager2026,
+  title={PAGER: Bridging the Semantic-Execution Gap in Point-Precise Geometric GUI Control},
+  author={Wei, Jingxuan and Bai, Xi and Liu, Shan and Jia, Caijun and Sun, Zheng and Xu, Xinglong and Li, Siyuan and Sun, Linzhuang and Yu, Bihui and He, Conghui and Tan, Cheng},
+  year={2026},
+  eprint={2605.15963},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  note={Accepted at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)},
+  url={https://arxiv.org/abs/2605.15963}
+}
+    </pre>
+  </div>
+</div>
+
+<!-- Intern-Atlas: title and author order verified against arXiv; acceptance follows the existing News announcement. -->
+<div id="publication-intern-atlas" style="display: flex; align-items: center; justify-content: flex-start; margin-bottom: 30px; gap: 20px; width: 100%;">
+  <div style="flex: 1; max-width: 40%; text-align: center;">
+    <div style="background-color: #007bff; color: white; padding: 5px 10px; display: inline-block; border-radius: 5px; margin-bottom: 10px;">
+      NeurIPS 2026
+    </div>
+    <!-- No paper thumbnail is available in this repository. -->
+    <div style="background-color: #f4f4f4; color: #007bff; padding: 30px 10px; border-radius: 5px; font-size: 24px; font-weight: bold;">
+      Intern-Atlas
+    </div>
+  </div>
+  <div style="flex: 1; padding-left: 20px;">
+    <h3 style="margin: 0;">
+      <a href="https://arxiv.org/abs/2604.28158" style="text-decoration: none; color: #007bff; font-weight: bold;">
+        Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists
+      </a>
+    </h3>
+    <p style="font-style: italic; margin: 5px 0;">
+      Yujun Wu, Dongxu Zhang, Xinchen Li, Jinhang Xu, Yiling Duan, Yumou Liu, Jiabao Pan, Qiyuan Zhu, Xuanhe Zhou, Jingxuan Wei, Siyuan Li, Jintao Chen, Conghui He, Cheng Tan
+    </p>
+    <p>
+      <a href="https://arxiv.org/pdf/2604.28158" style="text-decoration: none; color: #007bff; font-weight: bold;">[PDF]</a> &nbsp;|&nbsp;
+      <a href="https://intern-atlas.opendatalab.org.cn/" style="text-decoration: none; color: #007bff; font-weight: bold;">[Project]</a> &nbsp;|&nbsp;
+      <a href="#bibtex-intern-atlas" style="text-decoration: none; color: #007bff; font-weight: bold;">[BibTeX]</a>
+    </p>
+    <pre id="bibtex-intern-atlas" style="background-color: #f4f4f4; padding: 6px; border-radius: 3px;
+                overflow-x: auto; font-family: monospace; color: black;
+                white-space: pre-wrap; word-wrap: break-word; word-break: break-word;
+                font-size: 10px; line-height: 1.2; max-width: 100%;">
+@misc{internatlas2026,
+  title={Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists},
+  author={Wu, Yujun and Zhang, Dongxu and Li, Xinchen and Xu, Jinhang and Duan, Yiling and Liu, Yumou and Pan, Jiabao and Zhu, Qiyuan and Zhou, Xuanhe and Wei, Jingxuan and Li, Siyuan and Chen, Jintao and He, Conghui and Tan, Cheng},
+  year={2026},
+  eprint={2604.28158},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  note={Accepted at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)},
+  url={https://arxiv.org/abs/2604.28158}
+}
+    </pre>
+  </div>
+</div>
+
+<!-- TRACER: title and author order verified against arXiv; acceptance follows the existing News announcement. -->
+<div id="publication-tracer" style="display: flex; align-items: center; justify-content: flex-start; margin-bottom: 30px; gap: 20px; width: 100%;">
+  <div style="flex: 1; max-width: 40%; text-align: center;">
+    <div style="background-color: #007bff; color: white; padding: 5px 10px; display: inline-block; border-radius: 5px; margin-bottom: 10px;">
+      NeurIPS 2026
+    </div>
+    <!-- No paper thumbnail is available in this repository. -->
+    <div style="background-color: #f4f4f4; color: #007bff; padding: 30px 10px; border-radius: 5px; font-size: 24px; font-weight: bold;">
+      TRACER
+    </div>
+  </div>
+  <div style="flex: 1; padding-left: 20px;">
+    <h3 style="margin: 0;">
+      <a href="https://arxiv.org/abs/2605.09934" style="text-decoration: none; color: #007bff; font-weight: bold;">
+        TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents
+      </a>
+    </h3>
+    <p style="font-style: italic; margin: 5px 0;">
+      Bihui Yu, Caijun Jia, Jing Chi, Xiaohan Liu, Yining Wang, He Bai, Yuchen Liu, Jingxuan Wei, Junnan Zhu
+    </p>
+    <p>
+      <a href="https://arxiv.org/pdf/2605.09934" style="text-decoration: none; color: #007bff; font-weight: bold;">[PDF]</a> &nbsp;|&nbsp;
+      <a href="#bibtex-tracer" style="text-decoration: none; color: #007bff; font-weight: bold;">[BibTeX]</a>
+    </p>
+    <pre id="bibtex-tracer" style="background-color: #f4f4f4; padding: 6px; border-radius: 3px;
+                overflow-x: auto; font-family: monospace; color: black;
+                white-space: pre-wrap; word-wrap: break-word; word-break: break-word;
+                font-size: 10px; line-height: 1.2; max-width: 100%;">
+@misc{tracer2026,
+  title={TRACER: Verifiable Generative Provenance for Multimodal Tool-Using Agents},
+  author={Yu, Bihui and Jia, Caijun and Chi, Jing and Liu, Xiaohan and Wang, Yining and Bai, He and Liu, Yuchen and Wei, Jingxuan and Zhu, Junnan},
+  year={2026},
+  eprint={2605.09934},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  note={Accepted at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)},
+  url={https://arxiv.org/abs/2605.09934}
+}
+    </pre>
+  </div>
+</div>
+
 <div style="display: flex; align-items: center; justify-content: flex-start; margin-bottom: 30px; gap: 20px; width: 100%;">
 
   <!-- 左侧图片，占 1/3 页面宽度 -->
